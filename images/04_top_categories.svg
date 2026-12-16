@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="331.2pt" viewBox="0 0 576 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T21:37:02.357619</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.2 
+L 576 331.2 
+L 576 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 167.87375 320.4 
+L 565.2 320.4 
+L 565.2 47.436875 
+L 167.87375 47.436875 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 167.87375 307.992585 
+L 384.105723 307.992585 
+L 384.105723 293.701322 
+L 167.87375 293.701322 
+z
+" clip-path="url(#p9439bafb2a)" style="fill: #2774d9"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 167.87375 282.008471 
+L 384.105723 282.008471 
+L 384.105723 267.717207 
+L 167.87375 267.717207 
+z
+" clip-path="url(#p9439bafb2a)" style="fill: #2774d9"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 167.87375 256.024356 
+L 384.105723 256.024356 
+L 384.105723 241.733093 
+L 167.87375 241.733093 
+z
+" clip-path="url(#p9439bafb2a)" style="fill: #2774d9"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 167.87375 230.040241 
+L 411.134719 230.040241 
+L 411.134719 215.748978 
+L 167.87375 215.748978 
+z
+" clip-path="url(#p9439bafb2a)" style="fill: #2774d9"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 167.87375 204.056126 
+L 411.134719 204.056126 
+L 411.134719 189.764863 
+L 167.87375 189.764863 
+z
+" clip-path="url(#p9439bafb2a)" style="fill: #2774d9"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 167.87375 178.072012 
+L 411.134719 178.072012 
+L 411.134719 163.780749 
+L 167.87375 163.780749 
+z
+" clip-path="url(#p9439bafb2a)" style="fill: #2774d9"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 167.87375 152.087897 
+L 411.134719 152.087897 
+L 411.134719 137.796634 
+L 167.87375 137.796634 
+z
+" clip-path="url(#p9439bafb2a)" style="fill: #2774d9"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 167.87375 126.103782 
+L 438.163716 126.103782 
+L 438.163716 111.812519 
+L 167.87375 111.812519 
+z
+" clip-path="url(#p9439bafb2a)" style="fill: #2774d9"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 167.87375 100.119668 
+L 492.221709 100.119668 
+L 492.221709 85.828404 
+L 167.87375 85.828404 
+z
+" clip-path="url(#p9439bafb2a)" style="fill: #2774d9"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 167.87375 74.135553 
+L 546.279702 74.135553 
+L 546.279702 59.84429 
+L 167.87375 59.84429 
+z
+" clip-path="url(#p9439bafb2a)" style="fill: #2774d9"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1f1f1f" x="164.37375" y="304.646172" transform="rotate(-0 164.37375 304.646172)">Power Toothbrushes</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1f1f1f" x="164.37375" y="278.662058" transform="rotate(-0 164.37375 278.662058)">Digital Kitchen Scales</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1f1f1f" x="164.37375" y="252.677943" transform="rotate(-0 164.37375 252.677943)">Air Fryers</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1f1f1f" x="164.37375" y="226.693828" transform="rotate(-0 164.37375 226.693828)">Hair Straightening Irons</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1f1f1f" x="164.37375" y="200.709714" transform="rotate(-0 164.37375 200.709714)">Hair Curling Irons</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1f1f1f" x="164.37375" y="174.725599" transform="rotate(-0 164.37375 174.725599)">Curling Tongs &amp; Curling Wands</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1f1f1f" x="164.37375" y="148.741484" transform="rotate(-0 164.37375 148.741484)">Aroma Diffuser</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1f1f1f" x="164.37375" y="122.757369" transform="rotate(-0 164.37375 122.757369)">Led Makeup Mirror</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1f1f1f" x="164.37375" y="96.773255" transform="rotate(-0 164.37375 96.773255)">Laser Hair Removal Devices</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #1f1f1f" x="164.37375" y="70.78914" transform="rotate(-0 164.37375 70.78914)">Hair Dryers</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="387.105723" y="303.44461" transform="rotate(-0 387.105723 303.44461)">8</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="387.105723" y="277.460495" transform="rotate(-0 387.105723 277.460495)">8</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="387.105723" y="251.476381" transform="rotate(-0 387.105723 251.476381)">8</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="414.134719" y="225.492266" transform="rotate(-0 414.134719 225.492266)">9</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="414.134719" y="199.508151" transform="rotate(-0 414.134719 199.508151)">9</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="414.134719" y="173.524036" transform="rotate(-0 414.134719 173.524036)">9</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="414.134719" y="147.539922" transform="rotate(-0 414.134719 147.539922)">9</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="441.163716" y="121.555807" transform="rotate(-0 441.163716 121.555807)">10</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="495.221709" y="95.571692" transform="rotate(-0 495.221709 95.571692)">12</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="549.279702" y="69.587578" transform="rotate(-0 549.279702 69.587578)">14</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b6b6b" x="167.87375" y="41.977613" transform="rotate(-0 167.87375 41.977613)">Number of best-selling products per category, top 10</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="167.87375" y="21.436875" transform="rotate(-0 167.87375 21.436875)">Hair and beauty tools lead the best-seller categories</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9439bafb2a">
+   <rect x="167.87375" y="47.436875" width="397.32625" height="272.963125"/>
+  </clipPath>
+ </defs>
+</svg>

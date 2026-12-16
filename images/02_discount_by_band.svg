@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="302.4pt" viewBox="0 0 576 302.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T21:37:02.263653</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.4 
+L 576 302.4 
+L 576 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 10.8 264.092656 
+L 565.2 264.092656 
+L 565.2 47.436875 
+L 10.8 47.436875 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 36 264.092656 
+L 81.818182 264.092656 
+L 81.818182 163.0976 
+L 36 163.0976 
+z
+" clip-path="url(#p4e2cfd2166)" style="fill: #2774d9; fill-opacity: 0.35"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 127.636364 264.092656 
+L 173.454545 264.092656 
+L 173.454545 194.81502 
+L 127.636364 194.81502 
+z
+" clip-path="url(#p4e2cfd2166)" style="fill: #2774d9; fill-opacity: 0.48"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 219.272727 264.092656 
+L 265.090909 264.092656 
+L 265.090909 140.424252 
+L 219.272727 140.424252 
+z
+" clip-path="url(#p4e2cfd2166)" style="fill: #2774d9; fill-opacity: 0.61"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 310.909091 264.092656 
+L 356.727273 264.092656 
+L 356.727273 81.470145 
+L 310.909091 81.470145 
+z
+" clip-path="url(#p4e2cfd2166)" style="fill: #2774d9; fill-opacity: 0.74"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 402.545455 264.092656 
+L 448.363636 264.092656 
+L 448.363636 72.247272 
+L 402.545455 72.247272 
+z
+" clip-path="url(#p4e2cfd2166)" style="fill: #2774d9; fill-opacity: 0.87"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 494.181818 264.092656 
+L 540 264.092656 
+L 540 57.753817 
+L 494.181818 57.753817 
+z
+" clip-path="url(#p4e2cfd2166)" style="fill: #2774d9"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(35.823153 276.19207)">Under $5</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(28.255185 288.194805)">49% on sale</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(135.320455 276.19207)">$5–10</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(119.891548 288.194805)">46% on sale</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(223.775568 276.19207)">$10–25</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(211.527912 288.194805)">55% on sale</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(315.411932 276.19207)">$25–50</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(303.164276 288.194805)">67% on sale</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(403.867045 276.19207)">$50–100</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(394.800639 288.194805)">76% on sale</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(500.176065 276.19207)">$100+</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(486.437003 288.194805)">91% on sale</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_9">
+    <path d="M 10.8 264.092656 
+L 565.2 264.092656 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1f1f1f" x="58.909091" y="157.695256" transform="rotate(-0 58.909091 157.695256)">13%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1f1f1f" x="150.545455" y="189.412677" transform="rotate(-0 150.545455 189.412677)">9%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1f1f1f" x="242.181818" y="135.021908" transform="rotate(-0 242.181818 135.021908)">16%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1f1f1f" x="333.818182" y="76.067801" transform="rotate(-0 333.818182 76.067801)">23%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1f1f1f" x="425.454545" y="66.844928" transform="rotate(-0 425.454545 66.844928)">24%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1f1f1f" x="517.090909" y="52.351473" transform="rotate(-0 517.090909 52.351473)">26%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b6b6b" x="10.8" y="43.103759" transform="rotate(-0 10.8 43.103759)">Average discount by price band (full-price items count as 0%)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1f1f1f" x="10.8" y="21.436875" transform="rotate(-0 10.8 21.436875)">Pricier items get about twice the discount of the cheapest</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4e2cfd2166">
+   <rect x="10.8" y="47.436875" width="554.4" height="216.655781"/>
+  </clipPath>
+ </defs>
+</svg>
